@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Environment variables (contains Firebase API keys)
+.env
+.env.local
+.env.*.local
+
+# Logs & editors
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
